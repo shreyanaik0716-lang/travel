@@ -20,22 +20,6 @@
 
 ---
 
-## 📸 Screenshots
-- **Homepage:** Banner video, services, packages
-- **About Us:** Project description and social links
-- **Contact Us:** Form for inquiries
-- **Locations:** Detailed descriptions with star ratings
-
----
-
-## 📜 License
-Copyright © 2026 Karnataka Tourism.  
-All Rights Reserved.  
-
-Website developed by **H.D. Shreya**.
-
----
-
 ## 🤝 Connect
 Follow and connect via social platforms:
 - Facebook  
